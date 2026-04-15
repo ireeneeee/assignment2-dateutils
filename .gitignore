@@ -1,0 +1,10 @@
+#maven build folder
+target/
+
+nbproject/private/
+
+build/
+dist/
+
+.DS_Store
+Thumbs.db
